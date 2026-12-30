@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Night Drive",
+    "artist": "Demo Artist A",
+    "file": "downloads/demo-night-drive.mp3"
+  },
+  {
+    "title": "Rooftop",
+    "artist": "Demo Artist B",
+    "file": "downloads/demo-rooftop.mp3"
+  },
+  {
+    "title": "Sunday Light",
+    "artist": "Demo Artist C",
+    "file": "downloads/demo-sunday.mp3"
+  }
+]

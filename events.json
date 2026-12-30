@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Demo: OWL Listening Party",
+    "date": "2027-01-16",
+    "time": "6 PM",
+    "venue": "Sample Studio, Bengaluru",
+    "price": "₹299",
+    "age": "18+",
+    "demo": true,
+    "ticket": "ticket-1.html"
+  },
+  {
+    "title": "Demo: Night Shift Hip-Hop",
+    "date": "2027-01-30",
+    "time": "8 PM",
+    "venue": "Sample Rooftop, Bengaluru",
+    "price": "₹499",
+    "age": "21+",
+    "demo": true,
+    "ticket": "ticket-2.html"
+  },
+  {
+    "title": "Demo: Sunday Indie Jam",
+    "date": "2027-02-07",
+    "time": "4 PM",
+    "venue": "Sample Garden, Bengaluru",
+    "price": "₹199",
+    "age": "All ages",
+    "demo": true,
+    "ticket": "ticket-3.html"
+  }
+]
